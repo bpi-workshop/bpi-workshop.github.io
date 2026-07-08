@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BPI 2027 | 20th International Workshop on Business Process Intelligence</title>
+
+    <style>
+        :root {
+            --primary: #003366;
+            --secondary: #0077b6;
+            --accent: #00b4d8;
+            --light: #f8fafc;
+            --dark: #1f2937;
+            --border: #dbe4ee;
+            --success: #dff6e5;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background: white;
+        }
+
+        .container {
+            width: min(1200px, 92%);
+            margin: 0 auto;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 4rem 0;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            max-width: 850px;
+            margin-bottom: 1rem;
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: white;
+            border-bottom: 1px solid var(--border);
+        }
+
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            list-style: none;
+            gap: 1rem;
+            padding: 1rem 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: var(--secondary);
+        }
+
+        section {
+            padding: 4rem 0;
+        }
+
+        h2 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+
+        h3 {
+            color: var(--secondary);
+            margin: 1.5rem 0 0.75rem 0;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        .alert {
+            background: var(--success);
+            border-left: 5px solid #2e7d32;
+            padding: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .dates {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .card {
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 1.25rem;
+            background: white;
+        }
+
+        .topics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .topic-card,
+        .organizer-card {
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 1.5rem;
+            background: #fafcff;
+        }
+
+        ul {
+            margin-left: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.4rem;
+        }
+
+        .highlight {
+            background: #eef8fc;
+            border-radius: 12px;
+            padding: 2rem;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 1rem;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            padding: 0.8rem 1.2rem;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            opacity: 0.9;
+        }
+
+        .organizers {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .committee {
+            columns: 2;
+            column-gap: 3rem;
+        }
+
+        footer {
+            background: var(--primary);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .committee {
+                columns: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container hero">
+        <h1>20th International Workshop on Business Process Intelligence (BPI 2027)</h1>
+
+        <p>
+            In conjunction with the International Conference on Process Mining (ICPM 2027)
+        </p>
+
+        <p>
+            A leading workshop dedicated to process discovery,
+            conformance checking, business process intelligence,
+            formal process modeling, process analytics, and
+            descriptive process mining research.
+        </p>
+
+        #submissionCall for Papers</a>
+    </div>
+</header>
+
+<nav>
+    <div class="container">
+        <ul>
+            <li>#about</li>
+            <li><a href="#topics">Topics<<li>#challengeBPI Challenge</a></li>
+            <li>">Important Dates</a></li>
+            <li>submission">Submission</a></li>
+            <li>organizers">Organizers</a></li>
+            <li><aommittee</li>
+        </ul>
+    </div>
+</nav>
+
+<section id="about">
+    <div class="container">
+
+        <h2>About the Workshop</h2>
+
+        <p>
+            Business Process Intelligence (BPI) refers to the application
+            of data- and process-mining techniques within Business Process
+            Management. The field spans process discovery, conformance
+            checking, process analytics, process modeling, optimization,
+            monitoring, and many other approaches that are increasingly
+            important in both academia and industry.
+        </p>
+
+        <p>
+            The BPI workshop has a long-standing tradition as a venue for
+            innovative research on quantitative process analysis. It
+            provides an opportunity to discuss ongoing research, share
+            practical experiences, exchange ideas, and identify future
+            research directions.
+        </p>
+
+        <p>
+            We particularly welcome work on traditional process mining,
+            process discovery, conformance checking, formal methods, and
+            descriptive process intelligence approaches.
+        </p>
+
+    </div>
+</section>
+
+<section id="topics">
+    <div class="container">
+
+        <h2>Topics of Interest</h2>
+
+        <div class="topics-grid">
+
+            <div class="topic-card">
+                <h3>Data-Driven Analysis Techniques</h3>
+
+                <ul>
+                    <li>Process discovery</li>
+                    <li>Conformance and compliance checking</li>
+                    <li>Multi-perspective process mining</li>
+                    <li>Decision mining</li>
+                    <li>Root cause analysis</li>
+                    <li>Visualization techniques</li>
+                    <li>Event stream analysis</li>
+                    <li>Recommender systems</li>
+                    <li>Predictive analytics</li>
+                    <li>Business process simulation</li>
+                </ul>
+            </div>
+
+            <div class="topic-card">
+                <h3>Formal Process Intelligence</h3>
+
+                <ul>
+                    <li>Formal process models</li>
+                    <li>Process optimization</li>
+                    <li>Process integration</li>
+                    <li>Process similarity analysis</li>
+                    <li>Formal methods</li>
+                    <li>Process verification</li>
+                    <li>Mathematical optimization</li>
+                    <li>Dynamic composition of processes</li>
+                    <li>Formalization of intelligence goals</li>
+                </ul>
+            </div>
+
+            <div class="topic-card">
+                <h3>Management & Applications</h3>
+
+                <ul>
+                    <li>Business process quality</li>
+                    <li>Performance measurement</li>
+                    <li>Process governance</li>
+                    <li>Operations management</li>
+                    <li>Business process reengineering</li>
+                    <li>Risk and compliance management</li>
+                    <li>Resource allocation</li>
+                    <li>Process mining methodologies</li>
+                    <li>Industrial case studies</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section id="challenge">
+    <div class="container">
+
+        <div class="highlight">
+
+            <h2>BPI Challenge 2027</h2>
+
+            <p>
+                The BPI Challenge returns for its 11th edition.
+            </p>
+
+            <p>
+                Participants will analyze a real-life object-centric
+                dataset collected using the open-source GitHub scraping
+                framework <strong>PyStackT</strong>.
+            </p>
+
+            <p>
+                The challenge aims to showcase state-of-the-art process
+                mining tools and techniques while providing a reusable
+                benchmark dataset for object-centric process mining
+                research.
+            </p>
+
+            <p>
+                The three best teams will present their work during the
+                workshop and compete for the BPI Challenge award.
+            </p>
+
+        </div>
+
+    </div>
+</section>
+
+<section id="dates">
+    <div class="container">
+
+        <h2>Important Dates</h2>
+
+        <div class="alert">
+            Important dates will be announced after official ICPM 2027
+            workshop scheduling and submission deadlines become available.
+        </div>
+
+        <div class="dates">
+
+            <div class="card">
+                <h3>Paper Submission</h3>
+                <p>TBA</p>
+            </div>
+
+            <div class="card">
+                <h3>Notification</h3>
+                <p>TBA</p>
+            </div>
+
+            <div class="card">
+                <h3>Camera Ready</h3>
+                <p>TBA</p>
+            </div>
+
+            <div class="card">
+                <h3>Workshop Day</h3>
+                <p>ICPM 2027</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section id="submission">
+    <div class="container">
+
+        <h2>Call for Papers</h2>
+
+        <p>
+            Submitted papers will be evaluated based on significance,
+            originality, technical quality, and relevance to the workshop.
+        </p>
+
+        <p>
+            We particularly encourage submissions related to process
+            discovery, conformance checking, process modeling, formal
+            process intelligence, and the foundations of process mining.
+        </p>
+
+        <p>
+            Authors are expected to use the Springer LNCS/LNBIP format.
+            Papers may not exceed 12 pages including references.
+        </p>
+
+        <p>
+            The acceptance rate will remain at or below 50% in line with
+            Springer workshop proceedings policies.
+        </p>
+
+        <p>
+            Authors are encouraged to make software and data publicly
+            available whenever possible to foster reproducibility and
+            scientific progress.
+        </p>
+
+        #
+            Submission Link (Coming Soon)
+        </a>
+
+    </div>
+</section>
+
+<section id="organizers">
+    <div class="container">
+
+        <h2>Organizers</h2>
+
+        <div class="organizers">
+
+            <div class="organizer-card">
+                <h3>Andrea Burattin</h3>
+                <p>
+                    Associate Professor<br>
+                    Technical University of Denmark (DTU)
+                </p>
+            </div>
+
+            <div class="organizer-card">
+                <h3>Johannes De Smedt</h3>
+                <p>
+                    Associate Professor<br>
+                    KU Leuven, Belgium
+                </p>
+            </div>
+
+            <div class="organizer-card">
+                <h3>Marwan Hassani</h3>
+                <p>
+                    Assistant Professor<br>
+                    Eindhoven University of Technology (TU/e)
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section id="committee">
+    <div class="container">
+
+        <h2>Tentative Program Committee</h2>
+
+        <ul class="committee">
+            <li>Ahmed Awad</li>
+            <li>Jochen De Weerdt</li>
+            <li>Benoit Depaire</li>
+            <li>Claudio Di Ciccio</li>
+            <li>Chiara Di Francescomarino</li>
+            <li>Luciano García-Bañuelos</li>
+            <li>Gianluigi Greco</li>
+            <li>Gert Janssenswillen</li>
+            <li>Anna Kalenkova</li>
+            <li>Michael Leyer</li>
+            <li>Fabrizio Maggi</li>
+            <li>Jorge Munoz-Gama</li>
+            <li>Marco Pegoraro</li>
+            <li>Pnina Soffer</li>
+            <li>Seppe Vanden Broucke</li>
+            <li>Eric Verbeek</li>
+            <li>Matthias Weidlich</li>
+            <li>Hans Weigand</li>
+            <li>Han van der Aa</li>
+            <li>Wil van der Aalst</li>
+            <li>Boudewijn van Dongen</li>
+            <li>Bas van Zelst</li>
+            <li>Andrey Rivkin</li>
+            <li>Francesca Meneghello</li>
+        </ul>
+
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>
+            Business Process Intelligence Workshop 2027 (BPI 2027)
+        </p>
+        <p>
+            Held in conjunction with ICPM 2027
+        </p>
+    </div>
+</footer>
+
+</body>
+</html>
