@@ -16,6 +16,34 @@
             --success: #dff6e5;
         }
 
+        
+        .hero-layout {
+            display: flex;
+            align-items: center;        /* vertical centering for both items */
+            gap: 1rem;                  /* optional spacing between logo & text */
+        }
+
+        /* 2️⃣  Logo styling – keep it a reasonable size */
+        .logo {
+            max-height: 300px;           /* adjust to fit your design */
+            width: auto;
+            flex-shrink: 0;             /* don’t let it shrink in tight spaces */
+        }
+
+        /* 3️⃣  Give the text block some breathing room (optional) */
+        .hero-text {
+            flex: 1;                    /* take up remaining space if needed */
+        }
+
+        /* Optional: keep heading and paragraph typography consistent */
+        h1 { margin: 0 0 .5rem 0; }
+        p { margin: .25rem 0; }
+
+        /* Reset any default padding/margin on container – useful for the .container class if it already has some */
+        .container.hero {
+            padding: 1.5rem;
+        }
+
         * {
             box-sizing: border-box;
             margin: 0;
@@ -198,22 +226,26 @@
 <body>
 
 <header>
-    <div class="container hero">
-        <h1>20th International Workshop on Business Process Intelligence (BPI 2027)</h1>
+  <div class="container hero hero-layout">
+    <!-- Logo on the left -->
+    <img src="BPI27-logo.png" alt="BPI 2027 Logo" class="logo">
 
-        <p>
-            In conjunction with the International Conference on Process Mining (ICPM 2027)
-        </p>
+    <!-- All text wrapped in one element so flex works nicely -->
+    <div class="hero-text">
+      <h1>20th International Workshop on Business Process Intelligence (BPI 2027)</h1>
 
-        <p>
-            A leading workshop dedicated to process discovery,
-            conformance checking, business process intelligence,
-            formal process modeling, process analytics, and
-            descriptive process mining research.
-        </p>
+      <p>
+        In conjunction with the
+        <a href="https://icpmconference.org/2027/" target="_blank">International Conference on Process Mining (ICPM 2027)</a>
+      </p>
 
-   
+      <p>
+        A leading workshop dedicated to process discovery, conformance checking,
+        business process intelligence, formal process modeling, process analytics,
+        and descriptive process mining research.
+      </p>
     </div>
+  </div>
 </header>
 
 <nav>
@@ -415,7 +447,7 @@ BPI continues its well-established lineage of dissemination of descriptive and v
 
     </div>
 </section>
-
+<!-- 
 <section id="submission">
     <div class="container">
 
@@ -437,7 +469,78 @@ BPI continues its well-established lineage of dissemination of descriptive and v
         #Submission Link (Coming Soon)
 
     </div>
+</section> -->
+
+
+<section id="submission">
+    <div class="container">
+        <h2>Submission Instructions</h2>
+
+        <p>
+            Submissions must use the Springer LNCS/LNBIP format
+            (<a href="https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines" target="_blank">author guidelines</a>).
+            Papers must be written in English and cannot exceed 12 pages, including
+            tables, figures, references, and appendices.
+        </p>
+
+        <p>
+            Each paper should contain a short abstract clarifying its relation to the workshop topics,
+            clearly stating the problem being addressed, the goal of the work, the results achieved,
+            and its relation to existing work.
+        </p>
+
+        <p>
+            Papers should be submitted electronically as a self-contained PDF via the submission system:
+        </p>
+
+        <p>
+            <a href="https://easychair.org/conferences/?conf=icpm2027" target="_blank">
+                https://easychair.org/conferences/?conf=icpm2027
+            </a>
+        </p>
+
+        <p>
+            When submitting your paper in the submission system, please select the workshop track
+            "<strong>BPI 2027 – Business Process Intelligence</strong>".
+        </p>
+
+        <p>
+            Submissions must be original contributions that have not been published previously and
+            must not be simultaneously under review for any other conference, workshop, or journal.
+        </p>
+
+        <h3>Review Process</h3>
+
+        <p>
+            Submitted papers will be evaluated based on significance, originality, and technical quality.
+            Members of the program committee will review all submissions. Authors are encouraged to
+            indicate whether the data and software used in their work are publicly available and, if so,
+            provide links to the corresponding repositories.
+        </p>
+
+        <h3>Publication</h3>
+
+        <p>
+            Springer will publish all accepted workshop papers in a post-workshop proceedings volume
+            in the <strong>Lecture Notes in Business Information Processing (LNBIP)</strong> series.
+        </p>
+
+        <h3>Registration</h3>
+
+        <p>
+            At least one author of each accepted paper must register for and participate in the workshop.
+            Additional information regarding registration and attendance is available on the ICPM 2027
+            conference website:
+        </p>
+
+        <p>
+            <a href="https://icpmconference.org/2027/" target="_blank">
+                https://icpmconference.org/2027/
+            </a>
+        </p>
+    </div>
 </section>
+
 
 <section id="organizers">
     <div class="container">
